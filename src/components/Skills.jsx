@@ -27,6 +27,7 @@ export default function Skills() {
       color: 'from-tech-cyan to-blue-500',
       skills: [
         'Java (Spring Boot)',
+        'Python',
         'Node.js (NestJS, Express)',
         'ASP.NET Core',
         'Perl',
@@ -38,6 +39,7 @@ export default function Skills() {
       color: 'from-tech-purple to-purple-500',
       skills: [
         'React',
+        'Next.js',
         'SolidJS',
         'Angular',
         'TypeScript/JavaScript',
@@ -54,6 +56,7 @@ export default function Skills() {
         'SQL Server',
         'MongoDB',
         'Redis',
+        'ClickHouse',
       ],
     },
     {
@@ -77,6 +80,8 @@ export default function Skills() {
         'Azure DevOps',
         'Git/GitHub',
         'Linux/Bash',
+        'Temporal',
+        'Apache Superset',
       ],
     },
     {

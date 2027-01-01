@@ -11,15 +11,15 @@ export default function Experience() {
   const experiences = [
     {
       company: 'Eon Dental',
-      role: 'Software Engineer',
+      role: 'Senior Software Engineer',
       location: 'Jordan [On-site]',
       period: 'Apr 2026 - Present',
       description: 'Part of the manufacturing team, contributing to full-stack software development.',
       highlights: [
-        'Building scalable and structured backend services using NestJS',
-        'Developing web applications using React',
-        'Using Temporal to orchestrate workflows',
-        'Revamped Python services to improve performance by up to 5x'
+        'Delivered full-stack features using React, Next.js, NestJS, TypeScript and Python',
+        'Built backend services and Temporal workflows with better retries, timeouts and error reporting',
+        'Integrated Apache Superset dashboards using guest-token authentication',
+        'Optimized legacy Python services, improving performance by up to 5x',
       ],
       color: 'from-tech-cyan to-blue-500',
     },
@@ -27,11 +27,11 @@ export default function Experience() {
       company: 'Wiley/Atypon',
       role: 'Software Engineer',
       location: 'USA/Jordan [Hybrid]',
-      period: 'Sept 2024 - Present',
+      period: 'Sept 2024 - Apr 2026',
       description: 'Part of the eJournalPress team, handling the end-to-end manuscript submission flow.',
       highlights: [
         'Rewrote a complex conversion engine achieving 95% performance improvement',
-        'Contributing to 12 releases per year with consistent on-time delivery',
+        'Contributed to 12 releases per year with consistent on-time delivery',
         'Achieved 100% performance rating within first 7 months',
         'Completed multiple technical courses on LinkedIn',
       ],
@@ -48,7 +48,7 @@ export default function Experience() {
         'Designed Node.js backend services with clean architecture',
         'Implemented event-driven architecture using RabbitMQ and Kafka',
         'Built real-time features using WebSockets',
-        'Integrated Temporal.io for orchestrating long-running workflows',
+        'Integrated Temporal for orchestrating long-running workflows',
       ],
       color: 'from-tech-purple to-purple-500',
     },
@@ -68,10 +68,10 @@ export default function Experience() {
       color: 'from-tech-pink to-pink-500',
     },
     {
-      company: 'PayOne',
+      company: 'STS PayOne',
       role: 'Backend Java Developer',
-      location: 'Jordan [On-site]',
-      period: 'July 2022 - May 2023',
+      location: 'Jordan [Hybrid]',
+      period: 'Jan 2022 - July 2023',
       description: 'Worked as a Java backend engineer on HR Information Systems.',
       highlights: [
         'Contributed to SuiteCRM customization and Jira integrations',

@@ -10,7 +10,7 @@ const companyLogos = {
   'Wiley/Atypon': { type: 'image', src: wileyLogo, alt: 'Wiley/Atypon' },
   'Safe App': { type: 'image', src: safeLogo, alt: 'Safe App' },
   'Tahaluf Al-Emarat Technical Solutions': { type: 'image', src: tahalufLogo, alt: 'Tahaluf Al-Emarat Technical Solutions' },
-  'PayOne': { type: 'image', src: payoneLogo, alt: 'PayOne' },
+  'STS PayOne': { type: 'image', src: payoneLogo, alt: 'PayOne' },
 };
 
 const imageSizeClasses = {
