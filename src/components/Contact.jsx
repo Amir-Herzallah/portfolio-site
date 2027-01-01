@@ -61,9 +61,10 @@ export default function Contact() {
       const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
       if (!serviceId || !templateId || !publicKey) {
-        console.error('EmailJS configuration missing. Please set up environment variables.');
-        setIsError(true);
-        setIsSending(false);
+        // Without EmailJS settings, hand the message to the visitor's own mail app.
+        const subject = encodeURIComponent(`Message from ${formData.name}`);
+        const body = encodeURIComponent(`${formData.message}\n\n${formData.name}\n${formData.email}`);
+        window.location.href = `mailto:amirherzalla8@gmail.com?subject=${subject}&body=${body}`;
         return;
       }
 

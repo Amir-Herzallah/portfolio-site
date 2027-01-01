@@ -94,7 +94,7 @@ export default function TechIcon({ name, size = 20, className = '' }) {
   if (imageName && !imageError) {
     return (
       <img 
-        src={triedSvg ? `/tech-icons/${imageName}.svg` : `/tech-icons/${imageName}.png`}
+        src={triedSvg ? `${import.meta.env.BASE_URL}tech-icons/${imageName}.svg` : `${import.meta.env.BASE_URL}tech-icons/${imageName}.png`}
         alt={name}
         width={size}
         height={size}
