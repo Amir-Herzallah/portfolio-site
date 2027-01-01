@@ -1,11 +1,14 @@
+import { lazy, Suspense } from 'react';
 import { ThemeProvider, useTheme } from './context/ThemeContext';
-import ParticleBackground from './components/ParticleBackground';
+import BackgroundBoundary from './components/BackgroundBoundary';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
 import About from './components/About';
 import Experience from './components/Experience';
 import Skills from './components/Skills';
 import Contact from './components/Contact';
+
+const ParticleBackground = lazy(() => import('./components/ParticleBackground'));
 
 function AppContent() {
   const { theme } = useTheme();
@@ -41,7 +44,11 @@ function AppContent() {
         }}
       />
       
-      <ParticleBackground />
+      <BackgroundBoundary>
+        <Suspense fallback={null}>
+          <ParticleBackground />
+        </Suspense>
+      </BackgroundBoundary>
       <div className="relative z-10">
         <Navigation />
         <main>
