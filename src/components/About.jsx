@@ -10,19 +10,19 @@ export default function About() {
     {
       icon: Zap,
       title: '95% Performance Boost',
-      description: 'Rewrote a complex conversion engine achieving massive performance improvements',
+      description: 'Rewrote a complex conversion engine, cutting conversion time by 95%',
       color: 'from-tech-cyan to-blue-500',
     },
     {
       icon: TrendingUp,
-      title: '100% Achievement Rating',
-      description: 'Perfect performance rating within first 7 months at Wiley/Atypon',
+      title: '100% Performance Rating',
+      description: '100% performance rating from the line manager within the first 7 months at Wiley/Atypon',
       color: 'from-tech-purple to-purple-500',
     },
     {
       icon: BookOpen,
       title: 'Computer Engineering',
-      description: 'B.Sc. from University of Jordan with 3.60 GPA',
+      description: 'B.Sc. from The University of Jordan (3.60 GPA)',
       color: 'from-tech-pink to-pink-500',
     },
     {
@@ -75,7 +75,7 @@ export default function About() {
             style={{ color: 'var(--text-primary)' }}
             variants={itemVariants}
           >
-            I'm a passionate Full-Stack Software Engineer based in{' '}
+            I'm a Senior Full-stack Software Engineer with 5+ years of experience, based in{' '}
             <span className="text-tech-cyan font-bold drop-shadow-lg">Amman, Jordan</span>, specializing in building 
             scalable backend systems and modern web applications. With expertise in{' '}
             <span className="text-tech-purple font-bold drop-shadow-lg">Java (Spring Boot)</span>,{' '}

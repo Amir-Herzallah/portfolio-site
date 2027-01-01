@@ -115,7 +115,7 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 1 }}
           >
-            Full-Stack Software Engineer
+            Senior Software Engineer
           </motion.h2>
           <motion.p
             className="text-base sm:text-lg md:text-xl max-w-3xl mx-auto font-medium leading-relaxed"
