@@ -28,7 +28,8 @@ export default function Skills() {
       skills: [
         'Java (Spring Boot)',
         'Python',
-        'Node.js (NestJS, Express)',
+        'Node.js (NestJS, Express.js)',
+        'TypeScript',
         'ASP.NET Core',
         'Perl',
       ],
@@ -262,17 +263,17 @@ export default function Skills() {
             {[
               {
                 title: 'Performance First',
-                description: 'Proven track record of optimizing systems for 95% performance improvements',
+                description: "Cut a complex conversion engine's conversion time by 95% and improved legacy Python services by up to 5×",
                 icon: '⚡',
               },
               {
                 title: 'Clean Code Advocate',
-                description: 'Strong believer in SOLID principles, design patterns, and maintainable architecture',
+                description: 'Clean code practices, SOLID principles, design patterns and Clean Architecture',
                 icon: '✨',
               },
               {
-                title: 'Fast Learner',
-                description: 'Continuously upskilling through courses and competitive programming',
+                title: 'Competitive Programming',
+                description: 'Regularly solve coding challenges to improve skills in data structures and algorithms and stay up-to-date with best practices',
                 icon: '🚀',
               },
             ].map((item, index) => (

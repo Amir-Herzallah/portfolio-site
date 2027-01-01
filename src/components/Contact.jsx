@@ -358,7 +358,7 @@ export default function Contact() {
           style={{ color: 'var(--text-secondary)' }}
         >
           <p className="text-xs sm:text-sm font-medium">
-            © 2026 Amir Herzalla.
+            © {new Date().getFullYear()} Amir Herzalla.
           </p>
         </motion.div>
       </motion.div>

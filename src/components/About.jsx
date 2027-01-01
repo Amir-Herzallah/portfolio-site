@@ -75,12 +75,11 @@ export default function About() {
             style={{ color: 'var(--text-primary)' }}
             variants={itemVariants}
           >
-            I'm a Senior Full-stack Software Engineer with 5+ years of experience, based in{' '}
-            <span className="text-tech-cyan font-bold drop-shadow-lg">Amman, Jordan</span>, specializing in building 
-            scalable backend systems and modern web applications. With expertise in{' '}
-            <span className="text-tech-purple font-bold drop-shadow-lg">Java (Spring Boot)</span>,{' '}
-            <span className="text-tech-pink font-bold drop-shadow-lg">Node.js</span>, and{' '}
-            <span className="text-tech-green font-bold drop-shadow-lg">React</span>, I create elegant solutions to complex problems.
+            Senior Full-stack Software Engineer with 5+ years of experience building scalable backend systems and
+            modern web applications. Proficient in <span className="text-tech-cyan font-bold drop-shadow-lg">TypeScript, Node.js, NestJS, Python, Java (Spring Boot)</span>{' '}
+            and frontend frameworks including <span className="text-tech-green font-bold drop-shadow-lg">React, Next.js and SolidJS</span>. Experienced in{' '}
+            <span className="text-tech-purple font-bold drop-shadow-lg">microservices architecture</span>, event-driven systems (RabbitMQ/Kafka),
+            workflow orchestration (Temporal) and real-time features (WebSockets).
           </motion.p>
         </motion.div>
 
@@ -119,7 +118,7 @@ export default function About() {
           variants={itemVariants}
           className="mt-12 sm:mt-16 glass-strong rounded-3xl p-6 sm:p-8 md:p-12"
         >
-          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-center">
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 items-start">
             <div>
               <h3 className="text-2xl sm:text-3xl font-bold mb-4">
                 Currently Working At
@@ -134,6 +133,23 @@ export default function About() {
                   </div>
                 </div>
               </div>
+              <h3 className="text-2xl sm:text-3xl font-bold mt-8 mb-4">
+                Education
+              </h3>
+              <div className="flex items-start gap-3 sm:gap-4">
+                <div className="w-2 h-2 rounded-full bg-tech-pink mt-2 flex-shrink-0" />
+                <div>
+                  <h4 className="text-lg sm:text-xl font-semibold text-tech-pink drop-shadow-lg">B.Sc. in Computer Engineering</h4>
+                  <p className="text-sm sm:text-base" style={{ color: 'var(--text-primary)' }}>The University of Jordan (3.60 GPA)</p>
+                  <p className="text-xs sm:text-sm mt-1" style={{ color: 'var(--text-secondary)' }}>Sept 2019 - Dec 2023 · Amman, Jordan</p>
+                </div>
+              </div>
+              <h3 className="text-2xl sm:text-3xl font-bold mt-8 mb-4">
+                Languages
+              </h3>
+              <p className="text-sm sm:text-base font-medium" style={{ color: 'var(--text-primary)' }}>
+                Arabic (Native/Bilingual) · English (Fluent)
+              </p>
             </div>
             <div>
               <h3 className="text-2xl sm:text-3xl font-bold mb-4">
@@ -143,6 +159,7 @@ export default function About() {
                 {[
                   'Microservices Architecture',
                   'Event-Driven Systems (RabbitMQ/Kafka)',
+                  'Workflow Orchestration (Temporal)',
                   'Real-time Features (WebSockets)',
                   'Clean Architecture & SOLID Principles',
                   'CI/CD & Azure DevOps',

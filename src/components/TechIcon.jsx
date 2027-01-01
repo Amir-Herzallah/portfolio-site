@@ -21,7 +21,7 @@ import {
 const imageMap = {
   // Backend
   'Java (Spring Boot)': 'java',
-  'Node.js (NestJS, Express)': 'nodejs',
+  'Node.js (NestJS, Express.js)': 'nodejs',
   'ASP.NET Core': 'dotnet',
   'Perl': 'perl',
   
@@ -29,6 +29,7 @@ const imageMap = {
   'React': 'react',
   'SolidJS': 'solidjs',
   'Angular': 'angular',
+  'TypeScript': 'typescript',
   'TypeScript/JavaScript': 'typescript',
   'HTML5/CSS3': 'html5',
   
@@ -55,7 +56,7 @@ const imageMap = {
 // Fallback icons when image is not available
 const fallbackIconMap = {
   'Java (Spring Boot)': Coffee,
-  'Node.js (NestJS, Express)': Server,
+  'Node.js (NestJS, Express.js)': Server,
   'ASP.NET Core': Code2,
   'Perl': FileCode,
   'React': Code2,
